@@ -5,7 +5,7 @@ Welcome to the foodie_kyoto wiki!
 ## アーキテクチャ
 [クリーンアーキテクチャ](https://resocoder.com/2019/08/27/flutter-tdd-clean-architecture-course-1-explanation-project-structure/)
 
-db -> data source -> (model) -> repository -> (entity) -> use case -> controller -> state -> ui
+db <- data source <- (model) <- repository <- (entity) <- use case <- controller <- state <- ui
 
 ## デザインパターン
 * MVVM
